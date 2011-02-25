@@ -1,1 +1,6 @@
-Welcome to the sinatra-book-contrib wiki!
+Sinatra Book Contrib wiki
+
+### Pages
+
+*    [[Style-Guidelines]]
+*    [[Translations]]
