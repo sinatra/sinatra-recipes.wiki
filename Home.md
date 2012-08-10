@@ -1,6 +1,4 @@
-Sinatra Recipes
-
-### Pages
+### Sinatra Recipes Wiki
 
 *    [[Style-Guidelines]]
 *    [[Translations]]
