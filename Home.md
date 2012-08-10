@@ -1,4 +1,4 @@
-Sinatra Book Contrib wiki
+Sinatra Recipes
 
 ### Pages
 
