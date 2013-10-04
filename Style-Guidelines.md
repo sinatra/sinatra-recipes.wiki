@@ -1,5 +1,5 @@
 ## General guidelines for patches:
 
-* Keep lines to approximately 80 characters or less.  This is to allow git to do patches at the line level.
-* No embedded HTML.  We need to render to LaTeX (and then PDF), which won't support it.
-* Keep file extensions as `.md` for now.
+* 1行あたり最大80文字以内に収めてください。これはgitがパッチを認識できる基準です。
+* HTMLは埋め込まないでください。LaTeX(それからPDF)を書き出すときに不具合が生じてしまいます。
+* ファイルの拡張子は`.md`のままにしてください。
